@@ -1,7 +1,7 @@
 # Ex-5-RECOGNITION-OF-THE-GRAMMAR-anb-where-n-10-USING-YACC
 RECOGNITION OF THE GRAMMAR(anb where n>=10) USING YACC
-# Date:3/12/2026
-# Name: INFANT VIJAY A
+# Date:5/12/2026
+# Name: AKASH A
 # Aim:
 To write a YACC program to recognize the grammar anb where n>=10.
 # ALGORITHM
